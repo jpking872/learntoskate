@@ -504,10 +504,6 @@ input.pinInput {
 	width:220px;
 }
 
-.adminWrapper {
-	display: none;
-}
-
 #pinSubmit, .pointButton {
 	width: 70px;
 	height: 48px;

@@ -191,10 +191,6 @@ $(document).ready( function () {
 		}
 	})
 
-	$("#nameInput").keyup(function() {
-		CallAjax("/dynamic/ajax.php", {type : "checkAdmin", pin : $("#pinInput").val(), lname: $("#nameInput").val() }, ShowAdminPass);
-	})
-
 	$(".toggleShow").click(function () {
 		$(".showHideRow").toggle();
 	})

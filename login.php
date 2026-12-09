@@ -42,11 +42,9 @@ include_once("header.php");
             <p>
                 PIN:<br/><input type="password" id="pinInput" name="pin" size="6" maxlength="5"><br/>
                 Skater last name:<br/><input type="text" id="nameInput" name="last" size="15" maxlength="25"><br/>
-            </p>
-            <div class="adminWrapper">
-                Enter Admin Password:<br/>
+                Enter Password:<br/>
                 <input id="adminPass" type="password" name="adminPass" maxlength="16" size="15">
-            </div>
+            </p>
             <p>
                 <input id="pinSubmit" type="submit" name="submit" value="Submit">
             </p>
@@ -64,10 +62,8 @@ include_once("header.php");
                 if ($("input[name='last']").val().length < 2 || $("input[name='last']").val().length > 50) {
                     errorText += "Last name is required.<br/> ";
                 }
-                if ($(".adminWrapper").is(":visible")) {
-                    if ($("input[name='adminPass']").val().length < 8 || $("input[name='adminPass']").val().length > 16) {
-                        errorText += "Valid password is required.<br/> ";
-                    }
+                if ($("input[name='adminPass']").val().length < 8 || $("input[name='adminPass']").val().length > 16) {
+                    errorText += "Valid password is required.<br/> ";
                 }
                 var pin = new RegExp('^[A-Z,a-z,0-9]{5}$');
                 if (!pin.test($("input[name='pin']").val())) {

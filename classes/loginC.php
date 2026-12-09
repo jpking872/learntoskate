@@ -10,9 +10,9 @@ function Login($aPostVars) {
 
     $lastName = strlen($aPostVars['last']) <= 25 || strlen($aPostVars['last']) >= 2 ? $aPostVars['last'] : null;
 
-	$adminpass = (isset($_POST['adminPass'])) ? $_POST['adminPass'] : "";
+    $adminpass = isset($_POST['adminPass']) && (strlen($aPostVars['adminPass']) <= 20 || strlen($aPostVars['adminPass']) >= 8) ? $_POST['adminPass'] : false;
 
-	if (!$pin || !$lastName) {
+	if (!$pin || !$lastName || !$adminpass) {
 
 		return array('status' => false, 'data' => 'Invalid login parameters.');
 
