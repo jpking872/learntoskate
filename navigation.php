@@ -8,7 +8,6 @@ $isLogin = $_SERVER['REQUEST_URI'] == '/login.php';
 		<li><a href="/profile.php">PROFILE</a></li>
         <li><a href="/today.php">TODAY</a></li>
 		<li><a href="/signup.php">SIGNUP</a></li>
-        <li><a href="https://squareup.com/store/ice-skate-usa" target="_blank">PURCHASE</a></li>
 	<?php } ?>
 
 	<?php if ($sessionRole == 3) { ?>
@@ -25,8 +24,6 @@ $isLogin = $_SERVER['REQUEST_URI'] == '/login.php';
 	    <?php if (!$isLogin) { ?>
 		<li><a href="/login.php" id="loginButton">SIGN IN</a></li>
 		<?php } ?>
-		<li><a href="/register.php">REGISTER SKATER</a></li>
-		<li><a href="https://squareup.com/store/ice-skate-usa">PURCHASE</a></li>
 	<?php } ?>
 </ul>
 
@@ -37,7 +34,6 @@ $isLogin = $_SERVER['REQUEST_URI'] == '/login.php';
             <div class="smallNavItem"><a href="/profile.php">PROFILE</a></div>
 			<div class="smallNavItem"><a href="/today.php">TODAY</a></div>
 			<div class="smallNavItem"><a href="/signup.php">SIGNUP</a></div>
-            <div class="smallNavItem"><a href="https://squareup.com/store/ice-skate-usa">PURCHASE</a></div>
 	<?php } ?>
 
 	<?php if ($sessionRole == 3) { ?>
@@ -50,8 +46,6 @@ $isLogin = $_SERVER['REQUEST_URI'] == '/login.php';
 		<?php if (!$isLogin) { ?>
 		<div class="smallNavItem"><a href="/login.php" id="loginButton">SIGN IN</a></div>
 		<?php } ?>
-		<div class="smallNavItem"><a href="/register.php">REGISTER SKATER</a></div>
-		<div class="smallNavItem"><a href="https://squareup.com/store/ice-skate-usa">PURCHASE</a></div>
 	<?php } ?>
 
 

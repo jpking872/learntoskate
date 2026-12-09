@@ -37,13 +37,11 @@ function Login($aPostVars) {
 
             if ($aRow['role'] == 3) {
                 LogLogIn($aRow['id'], 'SUCCESS', '');
+                $_SESSION['id'] = $aRow['id'];
+                $_SESSION['name'] = $aRow['fname'] . " " . $aRow['lname'];
+                $_SESSION['role'] = $aRow['role'];
+                return array('status' => true, 'data' => $aRow);
             }
-            
-			$_SESSION['id'] = $aRow['id'];
-			$_SESSION['name'] = $aRow['fname'] . " " . $aRow['lname'];
-			$_SESSION['role'] = $aRow['role'];
-
-			return array('status' => true, 'data' => $aRow);
 
 		}
 

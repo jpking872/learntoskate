@@ -131,7 +131,9 @@ div.smallNav {
 }
 
 .messageHeader {
-	font-size: 20px;
+	margin-top:20px;
+	color: var(--highlight);
+	font-size: 22px;
 }
 
 .gold {
@@ -303,7 +305,7 @@ input.deleteReg {
 }
 
 #login_area p.loginMessage {
-	font-size: 16px;
+	font-size: 18px;
 	color:var(--highlight);
 }
 
@@ -565,7 +567,7 @@ input.registerPin {
 
 .signupLink {
 	margin-top:20px;
-	font-size:16px;
+	font-size:18px;
 }
 
 .signupLink a {

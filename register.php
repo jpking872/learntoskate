@@ -1,5 +1,7 @@
 <?php
 
+    exit;
+
 	include_once("classes/loginC.php");
 	include_once("incl/session.php");
 	include_once("incl/config.php");

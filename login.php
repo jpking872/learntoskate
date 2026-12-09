@@ -34,28 +34,10 @@ include_once("header.php");
     </div>
 
     <div id="login_area">
-        <p class="messageHeader gold">IMPORTANT CUSTOMER NOTICE</p>
-        <p class="signupLink gold">Dear Ice Skate Memorial City Customers,</p>
-        <p class="signupLink">Ice Skate Memorial City will officially close on <span class="gold">December 14, 2026.</span></p>
-        <p class="signupLink">Please keep track of your remaining points and purchase only what you anticipate using before our closing date.</p>
-        <ul class="signupLink">
-            <li class="gold">All points purchased in October, November, and December 2026 are final and non-refundable.</li>
-            <li><span class="gold">Points purchased more than one year ago have expired</span> and are not eligible for refunds.</li>
-            <li>All remaining points and credits must be used by <span class="gold"">December 14, 2026.</span></li>
-        </ul>
-        <p class="signupLink gold">DECEMBER SPECIALS:</p>
-        <p class="signupLink"><span class="gold">During the month of December, we will be offering discounted purchases</span> to our customers.
-            Please take advantage of these special offers while keeping our December 14 closing date in mind.</p>
-        <p class="signupLink gold">Management appreciates your cooperation and understanding as we prepare for the closure of Ice Skate Memorial City.</p>
-
-        <p class="signupLink gold">HERE ARE THE STEPS TO SIGN UP FOR LEARN TO SKATE CLASSES:</p>
-        <ol class="signupLink"><li>Submit the registration form and waiver which can be downloaded <a href="https://docs.google.com/forms/d/e/1FAIpQLScSAP63WMAyCIJ8NqKTAASPaRasvPJwhvM4D7t_cLIXR1zfJA/viewform?usp=header" download target="_blank">here</a>.</li>
-            <li><a href="/register.php">Register</a> your skater on this website.  Make a note of your pin because you will need it to log in and sign up for classes.</li>
-            <li>Purchase a skating plan. The points will be added to your account and you will be able to login once it is approved.</li>
-        </ol>
-
-        <p class="loginMessage"><?php echo $errorMessage ?></p>
+        <p class="messageHeader">Thank you to all our skaters and families for your support and participation over the years.  Ice Skate Memorial City officially closed
+            its doors on December 14, 2026. We sincerely appreciate the opportunity to have served our skating community and wish everyone the very best moving forward.</p>
         <div class="signupLink">Enter your PIN and last name:</div>
+        <p class="loginMessage"><?php echo $errorMessage ?></p>
         <form id="login_form" method="post" action="">
             <p>
                 PIN:<br/><input type="password" id="pinInput" name="pin" size="6" maxlength="5"><br/>
@@ -69,9 +51,6 @@ include_once("header.php");
                 <input id="pinSubmit" type="submit" name="submit" value="Submit">
             </p>
             <div style="clear:both"></div>
-            <p class="signupLink">
-                New skater?<br/><a class="userLink" href="/register.php">Create an account</a>
-            </p>
             <p class="signupLink">
                 Questions?<br/><a class="userLink" href="mailto:admin@skatetothepoint.com">admin@skatetothepoint.com</a>
             </p>
