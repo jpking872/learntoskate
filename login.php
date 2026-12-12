@@ -49,9 +49,6 @@ include_once("header.php");
                 <input id="pinSubmit" type="submit" name="submit" value="Submit">
             </p>
             <div style="clear:both"></div>
-            <p class="signupLink">
-                Questions?<br/><a class="userLink" href="mailto:admin@skatetothepoint.com">admin@skatetothepoint.com</a>
-            </p>
         </form>
     </div>
 
